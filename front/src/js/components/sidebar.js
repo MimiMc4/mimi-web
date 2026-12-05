@@ -35,7 +35,7 @@ class MimiSidebar extends HTMLElement {
                 ${sidebarLinks}
                 <div class="sidebar-status-divider"></div>
                 <div class="sidebar-status-block">
-                    <div class="sidebar-status-title">currently reading</div>
+                    <div class="sidebar-status-title">currently enjoying</div>
                     <div class="status-reading sidebar-status-value">···</div>
                 </div>
                 <div class="sidebar-status-block">
