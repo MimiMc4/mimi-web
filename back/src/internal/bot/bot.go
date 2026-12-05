@@ -80,6 +80,7 @@ func (b *TelegramBot) HandleWebhook(c *gin.Context) {
 
 	// Command routing
 	switch update.Message.Command() {
+
 	case "status":
 		stat, err := b.statusService.GetStatus(context.Background())
 
@@ -87,24 +88,24 @@ func (b *TelegramBot) HandleWebhook(c *gin.Context) {
 		if err != nil {
 			msgText = "Error reading the database."
 		} else {
-			msgText = fmt.Sprintf("Currently reading: %s\nRandom thought: %s", stat.Reading, stat.Message)
+			msgText = fmt.Sprintf("Currently enjoying: %s\nRandom thought: %s", stat.Reading, stat.Message)
 		}
 
 		msg := tgbotapi.NewMessage(chatID, msgText)
 		b.api.Send(msg)
 
-	case "reading":
+	case "enjoying":
 		newReading := update.Message.CommandArguments()
 		if newReading == "" {
-			b.api.Send(tgbotapi.NewMessage(chatID, "Content can`t be empty. Example: /reading Onii-chan wa oshimai!"))
+			b.api.Send(tgbotapi.NewMessage(chatID, "Content can't be empty. Example: /enjoying Onii-chan wa oshimai!"))
 			break
 		}
 
 		err := b.statusService.UpdateReading(context.Background(), newReading)
 		if err != nil {
-			b.api.Send(tgbotapi.NewMessage(chatID, "Error: Failed to update reading."))
+			b.api.Send(tgbotapi.NewMessage(chatID, "Error: Failed to update."))
 		} else {
-			b.api.Send(tgbotapi.NewMessage(chatID, "Reading updated to: "+newReading))
+			b.api.Send(tgbotapi.NewMessage(chatID, "Now enjoying: "+newReading))
 		}
 
 	case "message":
