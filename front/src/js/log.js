@@ -4,16 +4,16 @@ const DATA_URL = '/log_data/data.json';
 const DATE_LABEL = {
     anime: 'watched',
     manga: 'read',
-    game:  'played',
+    game: 'played',
     movie: 'watched',
-    vn:    'read',
-    book:  'read',
+    vn: 'read',
+    book: 'read',
 };
 
 const BADGES = {
-    star:    '★',
+    star: '★',
     rewatch: '↺',
-    drop:    '×',
+    drop: '×',
 };
 
 const list = document.getElementById('review-list');
@@ -111,6 +111,11 @@ list.addEventListener('click', e => {
     const open = !entry.classList.contains('is-open');
     list.querySelectorAll('.is-open').forEach(el => setOpen(el, false));
     setOpen(entry, open);
+
+    if (open && entry.querySelector('.review-title').textContent === 'Katamari Damacy') {
+        new Audio('/audio/playful-punk.mp3').play();
+    }
+
 });
 
 // tabs
@@ -119,5 +124,5 @@ tabs.forEach(tab => tab.addEventListener('click', () => {
     render(tab.dataset.type);
 }));
 
-reviews = await (await fetch(DATA_URL)).json();
+reviews = await(await fetch(DATA_URL)).json();
 render('all');

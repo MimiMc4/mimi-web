@@ -10,7 +10,7 @@
             "star",
             "rewatch"
         ],
-        "screenshot": "/log_data/img/katamari_screenshot.webp",
+        "screenshot": "/log_data/img/playful_punk.jpg",
         "meta": {
             "platform": "PS2"
         },
@@ -325,7 +325,9 @@
         "badges": [],
         "screenshot": "/log_data/img/walk_on_girl.webp",
         "meta": {
-            "directed by": "Masaaki Yuasa"
+            "directed by": "Masaaki Yuasa",
+            "adapted from": "novel",
+            "original work by": "Tomihiko Morimi"
         },
         "text": [
             "Really enjoyed the kinda surreal events on this seemingly endless night.",
@@ -362,7 +364,10 @@
             "drop"
         ],
         "screenshot": "/log_data/img/shibou_yuugi.webp",
-        "meta": {},
+        "meta": {
+            "adapted from": "light novel",
+            "original work by": "Yushi Ukai"
+        },
         "text": [
             "I gave this one a chance because I liked the way it's directed. It's very original.",
             "The problem is that the death games are not that interesting, and the overarching story is kind of non existent.",
@@ -582,7 +587,7 @@
         "title": "MAHOUTEQ!",
         "date": "2025-09-13",
         "release": "2025",
-        "creator": "mojitan",
+        "creator": "motijan",
         "cover": "/log_data/img/mahouteq_poster.png",
         "badges": [],
         "screenshot": "/log_data/img/mahouteq_screenshot.jpg",
