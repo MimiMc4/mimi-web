@@ -126,11 +126,7 @@ p {
     opacity: 0.85;
 }
 
-.review-release {
-    white-space: nowrap;
-}
-
-.review-creator {
+.review-release .review-creator {
     overflow-wrap: anywhere;
 }
 
