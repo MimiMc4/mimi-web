@@ -1,5 +1,3 @@
-import API from '../api.js';
-
 class MimiSidebar extends HTMLElement {
     constructor() {
         super();
@@ -9,10 +7,10 @@ class MimiSidebar extends HTMLElement {
         const active = this.getAttribute('active') || '';
 
         const pages = [
-            { href: 'home',         label: 'home' },
-            { href: 'about',        label: 'about' },
-            { href: 'projects',     label: 'projects' },
-            { href: 'reviews',      label: 'reviews' },
+            { href: 'home', label: 'home' },
+            { href: 'about', label: 'about' },
+            { href: 'projects', label: 'projects' },
+            { href: 'log', label: 'log' },
             { href: 'achievements', label: 'achievements' },
         ];
 
@@ -52,17 +50,14 @@ class MimiSidebar extends HTMLElement {
     }
 
     async _loadStatus() {
-        console.log('loadStatus called');
-        console.log('elements found:', document.querySelectorAll('.status-reading').length);
-
         try {
+            const { default: API } = await import('../api.js');
             const data = await API.getStatus();
             document.querySelectorAll('.status-reading').forEach(el => el.textContent = data.Reading ?? '---');
-            document.querySelectorAll('.status-message').forEach(el => el.textContent = data.Message  ?? '---');
+            document.querySelectorAll('.status-message').forEach(el => el.textContent = data.Message ?? '---');
         } catch (err) {
             console.error('Error cargando status:', err);
-            document.querySelectorAll('.status-reading').forEach(el => el.textContent = '---');
-            document.querySelectorAll('.status-message').forEach(el => el.textContent = '---');
+            document.querySelectorAll('.status-reading, .status-message').forEach(el => el.textContent = '---');
         }
     }
 }

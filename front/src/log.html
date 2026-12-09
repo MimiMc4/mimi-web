@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta property="og:title" content="mimi's log°•" />
+    <meta
+      property="og:description"
+      content="some brief opinions on animanga and more."
+    />
+    <meta property="og:url" content="https://mimi.tehe.moe/log" />
+    <meta
+      property="og:image"
+      content="https://mimi.tehe.moe/logos/logo-no-vect.png"
+    />
+    <meta name="theme-color" content="#FFDC7F" />
+
+    <title>reviews | meguca_mimi°•</title>
+    <link rel="stylesheet" href="generalStyles.css" />
+    <link rel="stylesheet" href="logStyles.css" />
+    <link rel="icon" href="/logos/logo-no-vect.png" />
+
+    <script type="text/javascript" src="/js/functions.js"></script>
+
+    <script type="module" src="/js/components/sidebar.js"></script>
+    <script type="module" src="/js/log.js"></script>
+  </head>
+
+  <body>
+    <div id="title-box" class="madoka-div">
+      <div id="title-container">
+        <div id="title">
+          log<a
+            style="color: white; text-decoration: none"
+            href="javascript:window.location.href=atob('dmVuZG9yLWNhY2hlLmh0bWw=');"
+            >°•</a
+          >
+        </div>
+        <div id="title-text">
+          <span id="click-here" style="cursor: pointer"> click here </span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document
+        .getElementById("click-here")
+        .addEventListener("click", springAlarm);
+
+      function springAlarm() {
+        var audio = new Audio("audio/alarm.wav");
+        audio.play();
+      }
+    </script>
+
+    <div id="marquee-container">
+      <marquee>
+        <span> I like the things I like </span>
+        <img style="width: 15px" src="log_data/img/diebuster_op.gif" />
+      </marquee>
+    </div>
+    <div id="border">
+      <mimi-sidebar active="log"></mimi-sidebar>
+      <div id="main" class="madoka-div">
+        <h2 style="text-align: left">My log:</h2>
+        <div id="main-text">
+          <p>
+            Here you can read my very unimportant small comments on the things I
+            want to talk about but have no one to talk about to.
+          </p>
+          <p>
+            Don't expect anything deep, I'm just going to make really brief
+            comments.
+          </p>
+          <p>Click on an entry to read my thoughts on it :)</p>
+
+          <div
+            style="
+              font-size: 0.8em;
+              color: #ffdc7f;
+              padding-top: 3vh;
+              text-align: center;
+            "
+          >
+            ⚠ some works may contain NSFW content ⚠
+          </div>
+        </div>
+
+        <section class="reviews-section">
+          <div class="review-tabs">
+            <button class="review-tab is-active" data-type="all">all</button>
+            <button class="review-tab" data-type="anime">anime</button>
+            <button class="review-tab" data-type="manga">manga</button>
+            <button class="review-tab" data-type="game">games</button>
+            <button class="review-tab" data-type="vn">visual novels</button>
+            <button class="review-tab" data-type="movie">movies</button>
+            <button class="review-tab" data-type="book">books</button>
+          </div>
+
+          <div id="review-list" class="review-list"></div>
+
+          <p id="review-empty" class="review-empty" hidden>Nothing here yet.</p>
+        </section>
+      </div>
+    </div>
+
+    <template id="year-template">
+      <section class="year-group">
+        <h3 class="year-heading"></h3>
+      </section>
+    </template>
+
+    <template id="review-template">
+      <article class="review-entry">
+        <div class="review-header">
+          <img class="review-thumb" alt="" loading="lazy" />
+          <div class="review-info">
+            <div class="review-top">
+              <h4 class="review-title"></h4>
+              <span class="review-badges"></span>
+            </div>
+            <div class="review-details">
+              <span class="review-release"></span>
+              <span class="review-creator"></span>
+            </div>
+          </div>
+          <button class="review-toggle" type="button"></button>
+        </div>
+        <div class="review-body">
+          <div class="review-body-inner">
+            <div class="review-body-content">
+              <img class="review-screenshot" alt="" loading="lazy" />
+              <div class="review-content">
+                <dl class="review-meta"></dl>
+                <div class="review-text"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>

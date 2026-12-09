@@ -1,0 +1,700 @@
+[
+    {
+        "type": "game",
+        "title": "Katamari Damacy",
+        "date": "2026-12-07",
+        "release": "2004",
+        "creator": "Namco",
+        "cover": "/log_data/img/katamari.jpg",
+        "badges": [
+            "star",
+            "rewatch"
+        ],
+        "screenshot": "/log_data/img/katamari_screenshot.webp",
+        "meta": {
+            "platform": "PS2"
+        },
+        "text": [
+            "This game is so original and simply fun. The core mechanic is fairly simple, but it works really well.",
+            "The royal presents are super cute. I didn't get all of them, but i loved the scarves and the guitar.",
+            "Some constellation stages are pure ragebait (of the good kind), and are great for variety.",
+            "The art direction and the music (only bangers allowed) push the game from a just a fun game to one of my favourites. "
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Look Back",
+        "date": "2026-11-07",
+        "release": "2024",
+        "creator": "Studio Durian",
+        "cover": "/log_data/img/look_back.jpg",
+        "badges": [
+            "star",
+            "rewatch"
+        ],
+        "screenshot": "/log_data/img/look_back_screenshot.jpeg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Tatsuki Fujimoto"
+        },
+        "text": [
+            "Out of all of Fujimoto's works, this might be my favourite. It's very inspiring.",
+            "It is a very honest story about the act of creation and its surroundings, with a sprinkle of the author's usual shenanigans.",
+            "The adaptation to anime is incredibly well done. It captures the essence and style of the original drawings perfectly, and it is just soo pretty..."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Tengoku Daimakyou",
+        "date": "2026-11-02",
+        "release": "2023",
+        "creator": "Production I.G.",
+        "cover": "/log_data/img/tengoku_daimakyou.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/tengoku_daimakyou_screenshot.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Masakazu Ishiguro"
+        },
+        "text": [
+            "Interesting sci-fi anime. I liked the ambientation.",
+            "It sets up many interesting misteries, but with this kind of stories, until everything is explained you don't know if it was worth it. (I have high hopes though)",
+            "I liked both protagonists, eỳspecially Kiruko.",
+            "Very well produced. The quality was great throughout the whole season. I hope we get a second one, but I might jump to the manga meanwhile."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Avatar: Seven Havens [Book 1]",
+        "date": "2026-10-30",
+        "release": "2026",
+        "creator": "Avatar Studios",
+        "cover": "/log_data/img/avatar_seven_havens.jpeg",
+        "badges": [],
+        "screenshot": "/log_data/img/seven_havens_screenshot.webp",
+        "meta": {},
+        "text": [
+            "After the legend of korra, my expectations for this franchise kind of lowered, wich means that i was able to find this one entertaining.",
+            "I liked the twin avatars dynamic.",
+            "The animation quality decreased a lot. It has some nice scenes, but it's generally somewhat stiff."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Shirobako",
+        "date": "2026-10-18",
+        "release": "2014",
+        "creator": "P.A. Works",
+        "cover": "/log_data/img/shirobako.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/shirobako_screenshot.jpg",
+        "meta": {},
+        "text": [
+            "It's always nice to learn about the anime industry.",
+            "Office anime always make me wish that when I enter the corporate world I end up surrounded by nice people. Probably not very realistic xd. ",
+            "Watching the 5 protagonist working towards their dream was inspiring. Especially the seiyuu girl.",
+            "I liked the gothic lolita girl"
+        ]
+    },
+    {
+        "type": "game",
+        "title": "Universal Paperclips",
+        "date": "2026-09-24",
+        "release": "2017",
+        "creator": "Frank Lantz",
+        "cover": "/log_data/img/Universal_Paperclips_Title_Screen.png",
+        "badges": [],
+        "screenshot": "/log_data/img/paperclip_screenshot.webp",
+        "meta": {
+            "platform": "web browser"
+        },
+        "text": [
+            "This is the best clicker game I've played.",
+            "The interface is very simple, but that is part of the charm.",
+            "I don't want to spoil anything because everybody should go play it <a href=\"https://www.decisionproblem.com/paperclips/\">now</a>, but the game is full of surprises.",
+            "It's not too long, so it'd make me happy if you tried to beat it."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Accel World",
+        "date": "2026-09-24",
+        "release": "2012",
+        "creator": "Sunrise",
+        "cover": "/log_data/img/accel_world.jpg",
+        "badges": [
+            "rewatch"
+        ],
+        "screenshot": "/log_data/img/Citron_Call.webp",
+        "meta": {
+            "adapted from": "light novel",
+            "original work by": "Reki Kawahara"
+        },
+        "text": [
+            "Comming from the guy that made SAO, you know this is not going to be life changing or anything, but it is a fun watch.",
+            "This anime's biggest strength is the technology and all the systems that are set around it.",
+            "The whole brain burst system is just a really cool idea, and it is able to portray tech as something misterious and sometimes esoteric.",
+            "I wish real life tech was like that and not full of evil corporate parasytes.",
+            "The in game character desings are cool."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Mobile Suit Gundam",
+        "date": "2026-08-20",
+        "release": "1979",
+        "creator": "Sunrise",
+        "cover": "/log_data/img/mobile_suit_gundam.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/char_amuro.webp",
+        "meta": {},
+        "text": [
+            "After watching the Char cosplay in Otaku no video I finally caved in and watch 0079, and it was great.",
+            "The story is such a journey. The white base starts being an improvised force and ends up being a found family key to the Federation's victory. I grew fond of everybody aboard the white base.",
+            "I liked the relationship between Amuro and his unsolicited role as a soldier. Also I really liked Char, his design is really cool and he just farms aura the whole show.",
+            "I will definetly continue whith UC gundam."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Otaku no Video",
+        "date": "2026-08-08",
+        "release": "1991",
+        "creator": "Gainax",
+        "cover": "/log_data/img/otaku_no_video.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/otaku_video_cosplay.jpg",
+        "meta": {},
+        "text": [
+            "Pretty cool documentary about otaku in the 80s.",
+            "Oldschool cel animation really hits different, right?",
+            "I enjoyed the story, and the interviews inbetween are interesting too. The music was good.",
+            "My main criticism is that it would have been nice to see something more about otaku women of the era"
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Mahou Shoujo Madoka Magica: Rebellion",
+        "date": "2026-07-04",
+        "release": "2013",
+        "creator": "Shaft",
+        "cover": "/log_data/img/rebellion.jpg",
+        "badges": [
+            "star",
+            "rewatch"
+        ],
+        "screenshot": "/log_data/img/rebellion_screenshot.jpg",
+        "meta": {
+            "music by": "Yuki Kajiura"
+        },
+        "text": [
+            "Anime was invented so this film could exist.",
+            "If the TV anime is incredibly good, this movie is somehow even better in every aspect. My love for it will never die.",
+            "I'm really excited for the next one after waiting an eternity. I don't know if it will be able to top this one though."
+        ]
+    },
+    {
+        "type": "game",
+        "title": "Pikuniku",
+        "date": "2026-06-13",
+        "release": "2019",
+        "creator": "Sectordub",
+        "cover": "/log_data/img/pikuniku.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/free_money.jpg",
+        "meta": {
+            "platform": "Nintendo Switch",
+            "money": "free"
+        },
+        "text": [
+            "Pretty short game, with a lot of personality, and a catchy OST.",
+            "Gameplay wise it's very simple, but the setting, the quirky characters, and the physics make the game really fun.",
+            "I got obsessed with the soundtrack for a few days. The way it does so much with just a little motif is amazing."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Mahou Shoujo Madoka Magica",
+        "date": "2026-06-10",
+        "release": "2011",
+        "creator": "Shaft",
+        "cover": "/log_data/img/Puella_Magi_Madoka_Magica.webp",
+        "badges": [
+            "star",
+            "rewatch"
+        ],
+        "screenshot": "/log_data/img/madoka.jpg",
+        "meta": {
+            "music by": "Yuki Kajiura"
+        },
+        "text": [
+            "I've watched this anime so many times that I've lost count. It is still one of the best things ever made.",
+            "I watched it along a friend who had never seen it before, and it was fun to see his reactions.",
+            "I don't think I have to say anything at all about this anime. It's basically my life long obsession.",
+            "I love everyone so much, and I love the music, the art, the story, the setting, the ...*gets knocked out by a club and dragged offstage*."
+        ]
+    },
+    {
+        "type": "vn",
+        "title": "Z.A.T.O. I Love the World and Everything in It",
+        "date": "2026-05-31",
+        "release": "2025",
+        "creator": "Ferry // Nopanamaman",
+        "cover": "/log_data/img/ZATO.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/zato_ira.jpg",
+        "meta": {
+            "platform": "PC (steam)",
+            "world": "loved"
+        },
+        "text": [
+            "This vn popped randomly on my steam page, and waow, I'm so glad I found it. I loved it.",
+            "The stellar point of this vn is how it's written. You read from Asia's POV, and just reading her internal monologue and how she views the world and reacts to it is incredible. I love her character so much.",
+            "The characters are very endearing (vadim too, even though I hate him a little bit), and the setting is very original.",
+            "Once the main mystery is kind of explained it loses a little bit of strength, but it manages to end on a high note."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "Midnight Serenade",
+        "date": "2026-04-23",
+        "release": "2026",
+        "creator": "Toni Caballero",
+        "cover": "/log_data/img/midnight-serenade.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/midnight-serenade-panel.jpg",
+        "meta": {},
+        "text": [
+            "I love girls band stories.",
+            "I started reading completely blind and was surprised by the fantasy elements, but they were pretty cool.",
+            "The characters have actual songs created by the mangaka. I really liked them.",
+            "This is actually a spanish manga. It's great to see local authors be granted these opportunities."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Ikoku Nikki",
+        "date": "2026-03-30",
+        "release": "2026",
+        "creator": "Studio Shuka",
+        "cover": "/log_data/img/ikoku_nikki.webp",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/ikoku_tanjoubi.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Tomoko Yamashita"
+        },
+        "text": [
+            "I love this anime's sensitivity.",
+            "I really connected with how it portrays people who in some way differ from society's expectations.",
+            "I loved seeing Asa and Makio helping each other to grow in their own way.",
+            "I want to become someone like Makio as I grow up."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "Chainsaw Man [Part 2]",
+        "date": "2026-03-24",
+        "release": "2022 - 2026",
+        "creator": "Tatsuki Fujimoto",
+        "cover": "/log_data/img/chainsaw2.webp",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/chainsaw_america.webp",
+        "meta": {},
+        "text": [
+            "What an ending, huh?",
+            "I really liked Asa, but I wish we could have seen a little bit more about her in the end.",
+            "I also liked how it explores Denji's relationship to being Chainsaw Man and how it hurts him.",
+            "My favourite part was seeing Nayuta and Denji's family.",
+            "Even if it was a little bit chaotic in the end, I enjoyed it a lot (but not as much as part one)."
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Night Is Short, Walk On Girl",
+        "date": "2026-03-05",
+        "release": "2017",
+        "creator": "Science SARU",
+        "cover": "/log_data/img/night_is_short.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/walk_on_girl.webp",
+        "meta": {
+            "directed by": "Masaaki Yuasa"
+        },
+        "text": [
+            "Really enjoyed the kinda surreal events on this seemingly endless night.",
+            "Very eccentric characters. It kinda reminded me to The Little Prince for some reason.",
+            "I liked it's message about interconnection.",
+            "Yuasa visuals astounding as usual. Also, hearing Kana Hanazawa and Hiroshi Kamiya makes me happy.",
+            "It cheered me up."
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Peep “TV” Show",
+        "date": "2026-03-04",
+        "release": "2004",
+        "creator": "Yutaka Tsuchiya",
+        "cover": "/log_data/img/peep_tv_show.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/peep_tv_show_in.jpg",
+        "meta": {},
+        "text": [
+            "A movie from 2003 made a pretty good description of how the internet messes up your head sometimes. Still holds up 23 years later.",
+            "Really original visuals, like recorded on surveillance cameras.",
+            "Cute lolita outfits. And even cuter computers."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Shibou Yuugi de Meshi wo Kuu.",
+        "date": "2026-03-03",
+        "release": "2026",
+        "creator": "Studio Deen",
+        "cover": "/log_data/img/shibou_yuugi.jpg",
+        "badges": [
+            "drop"
+        ],
+        "screenshot": "/log_data/img/shibou_yuugi.webp",
+        "meta": {},
+        "text": [
+            "I gave this one a chance because I liked the way it's directed. It's very original.",
+            "The problem is that the death games are not that interesting, and the overarching story is kind of non existent.",
+            "The things that make these kind of stories interesting are original games and good character drama, and I found neither."
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Our Little Sister",
+        "date": "2026-03-02",
+        "release": "2015",
+        "creator": "Hirokazu Kore-eda",
+        "cover": "/log_data/img/our_little_sister.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/kouda_sisters_suzu.webp",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Akimi Yoshida"
+        },
+        "text": [
+            "The best way to describe this movie is that it's like a slice of life live action movie.",
+            "There are no big plot points; it's just people living life, dealing with their circumstances.",
+            "I liked the dynamic between the sisters. Their personalities match really well.",
+            "I probably should watch more live action stuff."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Sono Bisque Doll wa Koi o Suru [Season 1 && 2]",
+        "date": "2026-02-03",
+        "release": "2022, 2025",
+        "creator": "CloverWorks",
+        "cover": "/log_data/img/sono_bisque.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/marin-gojo.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Shinichi Fukuda"
+        },
+        "text": [
+            "These two are such cutie pies.",
+            "It's always cool having passionate characters in a story. Everyone in here is passionate about something, and I like that.",
+            "I wasn't expecting Marin to be such an otaku, but she is so so real. Also Gojo has the kindest soul, he is so considerate and caring, and he is so skilled too. I would fall in love with him too."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "My Girl",
+        "date": "2026-02-03",
+        "release": "2006 - 2010",
+        "creator": "Mizu Sahara",
+        "cover": "/log_data/img/my_girl.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/koharu-masamune.webp",
+        "meta": {},
+        "text": [
+            "What a bittersweet story.",
+            "It was full of many different kinds of love. And plenty of grief too.",
+            "There were lots of endearing moments between Koharu and Masamune, and everyone else too.",
+            "The art was incredibly pretty.",
+            "I cried."
+        ]
+    },
+    {
+        "type": "book",
+        "title": "Manga in Theory and Practice: The Craft of Creating Manga",
+        "date": "2026-02-02",
+        "release": "2015",
+        "creator": "Hirohiko Araki",
+        "cover": "/log_data/img/manga.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/araki.jpg",
+        "meta": {},
+        "text": [
+            "A really interesting dive into what it takes to make manga.",
+            "In this book Araki explains the different pillars that build his manga and stories. He also talks about his experience in the industry, and you can see cool things that happen behind the scenes.",
+            "The focus is shonen manga, but I think many ideas can be extrapolated to other mediums and genres."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "Chainsaw Man [Part 1]",
+        "date": "2026-01-25",
+        "release": "2018 - 2020",
+        "creator": "Tatsuki Fujimoto",
+        "cover": "/log_data/img/Chainsawman.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/power-driving.webp",
+        "meta": {},
+        "text": [
+            "Probably one of the best things to ever come out of battle shonen manga.",
+            "The tone is rowdy and irreverent but underneath there is a great degree of sensitivity and heart. The story is very blunt; people just die, and the survivors have to deal with it.",
+            "I love how Fujimoto writes his characters. I loved Denji and how he looks for purpose and genuine human connections, but he doesn't really understand what he's looking for. His relationship with Power was very sweet.",
+            "The art was great as usual. The style is so characteristic."
+        ]
+    },
+    {
+        "type": "movie",
+        "title": "Chou Kaguya-hime!",
+        "date": "2026-01-24",
+        "release": "2026",
+        "creator": "Studio Colorido",
+        "cover": "/log_data/img/kaguya-hime.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/kaguya-iroha.jpg",
+        "meta": {},
+        "text": [
+            "Kaguya-hime but with vtubers, idols and vr moba games. It does a solid job at portraying modern otaku vtuber/idol culture.",
+            "While watching it at first I thought it was just a cute little movie, but the last hour was really good. Kinda spoilery but I was surprised seeing yuri that doesn't barely hide behind subtext.",
+            "The animation was amazing, and I loved the in-game character designs. It was nice hearing World is mine and Melt. Also, Beat Saber mentioned (3 seconds reference)."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Tatsuki Fujimoto 17-26",
+        "date": "2026-01-20",
+        "release": "2025",
+        "creator": "multiple studios",
+        "cover": "/log_data/img/Tatsuki_Fujimoto_17-26.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/woke-up-as-a-girl.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Tatsuki Fujimoto"
+        },
+        "text": [
+            "After Fire Punch, I wanted more from this man. This anthology of short stories is really cool; some were not as good as others, but pretty crazy stuff as usual.",
+            "My favorites were:",
+            "<ul style=\"margin-top: 0px;\"> <li>Woke up as a girl syndrome</li> <li>Sisters</li> <li>Shikaku</li> <li>Nayuta of the prophecy</li> </ul>",
+            "This guy really likes little sisters."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "Fire Punch",
+        "date": "2026-01-18",
+        "release": "2016 - 2018",
+        "creator": "Tatsuki Fujimoto",
+        "cover": "/log_data/img/firepunch.webp",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/become_fire_punch.jpg",
+        "meta": {},
+        "text": [
+            "Even if life sucks, maybe you should just keep on living. Something good might happen.",
+            "This story has left me speechless. The premise is incredibly original and totally insane. Fujimoto just knows how to make the most of it, asking deep questions along the way. The art is incredible as usual.",
+            "I wasn't expecting cinema to have such an important role in the story, but I really enjoyed its presence throughout. I loved Togata too."
+        ]
+    },
+    {
+        "type": "vn",
+        "title": "Planetarian ~Chiisana Hoshi no Yume~ HD Edition",
+        "date": "2025-12-28",
+        "release": "2017",
+        "creator": "Key",
+        "cover": "/log_data/img/Planetarian_HD.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/planetarian_screenshot.jpg",
+        "meta": {
+            "platform": "PC (steam)",
+            "originally released": "2004",
+            "written by": "Yuichi Suzumoto"
+        },
+        "text": [
+            "Really short read, but really emotive.",
+            "I liked the contrast between the cruelty of the real world, and the almost romantic worldview of Yumemi, a remnant of a distant past. She is really endearing.",
+            "It left me feeling that even in such a dark reality there is still room for hope."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Oniichan wa Oshimai!",
+        "date": "2025-11-09",
+        "release": "2023",
+        "creator": "Studio Bind",
+        "cover": "/log_data/img/onimai_small.webp",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/onimai_scene.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Nekotofu"
+        },
+        "text": [
+            "I don't know why, but I love these kinds of stories in which the main character begins to make new friends and they all have fun together, after having been alone for a long time. They feel full of hope.",
+            "Also I really liked the gender bend dynamic. It was really cute seeing Mahiro start feeling more and more comfortable with her (his?) feminine side.",
+            "Over all it was a really enjoyable watch. You can feel the studio's passion on each chapter (maybe too much booba tho)."
+        ]
+    },
+    {
+        "type": "vn",
+        "title": "Tsui no Sora",
+        "date": "2025-09-17",
+        "release": "1999",
+        "creator": "KeroQ",
+        "cover": "/log_data/img/TsuiNoSora.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/tsui_no_sora.jpg",
+        "meta": {
+            "platform": "PC",
+            "written by": "SCA-ji"
+        },
+        "text": [
+            "The novel starts really strong. The premise makes you ask a ton of questions, and the presentation is super mysterious, especially with that eye looking at you.",
+            "It has great ideas and some strong routes, but in the end some things felt unresolved, and some scenes are just bad.",
+            "Either way, it was a good read."
+        ]
+    },
+    {
+        "type": "vn",
+        "title": "MAHOUTEQ!",
+        "date": "2025-09-13",
+        "release": "2025",
+        "creator": "mojitan",
+        "cover": "/log_data/img/mahouteq_poster.png",
+        "badges": [],
+        "screenshot": "/log_data/img/mahouteq_screenshot.jpg",
+        "meta": {
+            "platform": "PC (steam)"
+        },
+        "text": [
+            "Really short visual novel about an unemployed girl who gets a job to buy an expensive anime figure.",
+            "Pretty short story but really charming. The visual presentation is so cool (the art is literally made in MS Paint lol), and there were some cool music tracks too.",
+            "It's a cute little vn for anyone that likes magical girls."
+        ]
+    },
+    {
+        "type": "manga",
+        "title": "Genshiken",
+        "date": "2025-09-12",
+        "release": "2002 - 2006",
+        "creator": "Shimoku Kio",
+        "cover": "/log_data/img/Genshiken_vol._1.png",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/genshiken_panel.PNG",
+        "meta": {},
+        "text": [
+            "I had a lot of fun reading this manga. It's a slice of life story centered around otaku culture. The character chemistry is great, I enjoyed reading their back-and-forth conversations a lot.",
+            "I liked how it talks about accepting yourself and eachother. I also really liked the way the series handles romantic relationships, they feel so natural.",
+            "I know there's a second part to this manga, but it's been a while since I was this sad about finishing a story and leaving the characters behind..."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Alien 9",
+        "date": "2025-08-23",
+        "release": "2001 - 2002",
+        "creator": "J.C.Staff",
+        "cover": "/log_data/img/alien9.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/alien_nine.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Hitoshi Tomizawa"
+        },
+        "text": [
+            "Yuri please don't cry anymore, you'll break my heart...",
+            "Started watching on a whim because I thought the character design was cute. I was really surprised with the way it tells its story, specially the dream scenes, they were so so good.",
+            "Kinda sad that the OVA doesn't adapt the full story, so I guess I'll read the manga."
+        ]
+    },
+    {
+        "type": "vn",
+        "title": "Saya no uta (remaster)",
+        "date": "2025-08-17",
+        "release": "2019",
+        "creator": "Nitroplus",
+        "cover": "/log_data/img/saya_no_uta.webp",
+        "badges": [],
+        "screenshot": "/log_data/img/saya.jpg",
+        "meta": {
+            "platform": "PC (steam)",
+            "originally released": "2003",
+            "written by": "Gen Urobuchi"
+        },
+        "text": [
+            "Unsettling, but the atmosphere grabs you and doesn't let you look away.",
+            "I'll probably have to read it again to fully grasp it.",
+            "The backgrounds were great.",
+            "Will be listening to some of the tracks."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Sangatsu no lion [Season 1 && 2]",
+        "date": "2025-08-15",
+        "release": "2016 - 2018",
+        "creator": "Shaft",
+        "cover": "/log_data/img/sangatsu.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/sangatsu-river.jpg",
+        "meta": {
+            "adapted from": "manga",
+            "original work by": "Chica Umino"
+        },
+        "text": [
+            "Beautiful story about letting yourself depend on others.",
+            "A story filled with hope. Lots of lovable characters. The relationship between Rei and the Kawamoto family was super sweet.",
+            "Got me interested in shogi.",
+            "Maybe in the future we will get a season 3..."
+        ]
+    },
+    {
+        "type": "anime",
+        "title": "Gunbuster && Diebuster",
+        "date": "2025-03-02",
+        "release": "1988 - 1989 || 2004 - 2006",
+        "creator": "Gainax",
+        "cover": "/log_data/img/gundiebuster_50.jpg",
+        "badges": [
+            "star"
+        ],
+        "screenshot": "/log_data/img/gunbuster_end.jpg",
+        "meta": {},
+        "text": [
+            "オカエリナサイ",
+            "Really cool to see the differences on style from these giant directors.",
+            "Noriko is great at aura farming.",
+            "Both of the endings were really special, glad I could experience this blind.",
+            "The ost has some really majestic tracks."
+        ]
+    }
+]
