@@ -103,6 +103,7 @@ function setOpen(entry, open) {
     entry.classList.toggle('is-open', open);
 }
 
+const katamariSound = new Audio('/audio/playful-punk.mp3');
 // abrir y cerrar entradas
 list.addEventListener('click', e => {
     const entry = e.target.closest('.review-entry');
@@ -112,10 +113,11 @@ list.addEventListener('click', e => {
     list.querySelectorAll('.is-open').forEach(el => setOpen(el, false));
     setOpen(entry, open);
 
-    if (open && entry.querySelector('.review-title').textContent === 'Katamari Damacy') {
-        new Audio('/audio/playful-punk.mp3').play();
+    if (open
+        && entry.querySelector('.review-title').textContent === 'Katamari Damacy'
+        && katamariSound.paused) {
+        katamariSound.play();
     }
-
 });
 
 // tabs
