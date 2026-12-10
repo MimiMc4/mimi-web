@@ -104,6 +104,30 @@ function setOpen(entry, open) {
 }
 
 const katamariSound = new Audio('/audio/playful-punk.mp3');
+
+function katamariGamble(entry) {
+
+    if (entry.querySelector('.review-title').textContent === 'Katamari Damacy') {
+        const shot = entry.querySelector('.review-screenshot');
+
+        // guarda la captura original la primera vez y la restaura en cada apertura
+        shot.dataset.original ??= shot.getAttribute('src');
+        shot.src = shot.dataset.original;
+
+        // Lanzar moneda
+        if (Math.random() < 0.25) {
+            const shot = entry.querySelector('.review-screenshot');
+            shot.src = "/log_data/img/playful_punk.gif";
+
+            if (katamariSound.paused) {
+                katamariSound.play();
+            }
+        }
+
+
+    }
+}
+
 // abrir y cerrar entradas
 list.addEventListener('click', e => {
     const entry = e.target.closest('.review-entry');
@@ -113,10 +137,8 @@ list.addEventListener('click', e => {
     list.querySelectorAll('.is-open').forEach(el => setOpen(el, false));
     setOpen(entry, open);
 
-    if (open
-        && entry.querySelector('.review-title').textContent === 'Katamari Damacy'
-        && katamariSound.paused) {
-        katamariSound.play();
+    if (open) {
+        katamariGamble(entry);
     }
 });
 
