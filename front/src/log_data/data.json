@@ -570,6 +570,7 @@
         "release": "1999",
         "creator": "KeroQ",
         "cover": "/log_data/img/TsuiNoSora.webp",
+        "nsfw": true,
         "badges": [],
         "screenshot": "/log_data/img/tsui_no_sora.jpg",
         "meta": {
@@ -578,7 +579,7 @@
         },
         "text": [
             "The novel starts really strong. The premise makes you ask a ton of questions, and the presentation is super mysterious, especially with that eye looking at you.",
-            "It has great ideas and some strong routes, but in the end some things felt unresolved, and some scenes are just bad.",
+            "It has great ideas and some strong routes, but in the end some things felt unresolved.",
             "Either way, it was a good read."
         ]
     },
@@ -646,6 +647,7 @@
         "release": "2019",
         "creator": "Nitroplus",
         "cover": "/log_data/img/saya_no_uta.webp",
+        "nsfw": true,
         "badges": [],
         "screenshot": "/log_data/img/saya.jpg",
         "meta": {

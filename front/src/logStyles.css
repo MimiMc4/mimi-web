@@ -2,6 +2,14 @@ p {
     margin-bottom: 0px;
 }
 
+.age-warning {
+    font-size: 0.8em;
+    color: #ffdc7f;
+    padding-top: 3vh;
+    text-align: center;
+    color: #FF9ECB;
+}
+
 .reviews-section {
     padding: 3% 0 0;
 }
@@ -110,6 +118,13 @@ p {
     margin: 0;
     font-weight: bold;
     overflow-wrap: anywhere;
+}
+
+.review-age-warning {
+    font-size: 0.8em;
+    color: #FF9ECB;
+    border: 1px solid #FF9ECB;
+    padding: 0 5px;
 }
 
 .review-badges {

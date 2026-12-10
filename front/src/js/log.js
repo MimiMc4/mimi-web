@@ -33,6 +33,7 @@ function buildEntry(r) {
     entry.querySelector('.review-title').textContent = r.title;
     entry.querySelector('.review-release').textContent = r.release ?? '';
     entry.querySelector('.review-creator').textContent = r.creator ?? '';
+    if (!r.nsfw) entry.querySelector('.review-age-warning').remove();
 
     const thumb = entry.querySelector('.review-thumb');
     thumb.src = r.cover;
