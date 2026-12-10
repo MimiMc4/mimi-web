@@ -20,7 +20,7 @@ class MimiSidebar extends HTMLElement {
 
         const sidebarLinks = pages.map(p =>
             `<div><a href="${p.href}"${p.href === active ? ' class="active"' : ''}>• ${p.label}</a></div>`
-        ).join('\n            ');
+        ).join('\n');
 
         this.innerHTML = `
             <div id="mobile-bar" class="madoka-div">
