@@ -115,7 +115,7 @@ function katamariGamble(entry) {
         shot.src = shot.dataset.original;
 
         // Lanzar moneda
-        if (Math.random() < 0.25) {
+        if (Math.random() < 0.40) {
             const shot = entry.querySelector('.review-screenshot');
             shot.src = "/log_data/img/playful_punk.gif";
 
