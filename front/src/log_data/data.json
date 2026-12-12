@@ -1,5 +1,25 @@
 [
     {
+        "type": "manga",
+        "title": "My Wandering Warrior Existence",
+        "date": "2026-12-12",
+        "release": "2022",
+        "creator": "Kabi Nagata",
+        "cover": "/log_data/img/wandering_warrior.jpg",
+        "badges": [],
+        "screenshot": "/log_data/img/nagata_photos.jpg",
+        "meta": {},
+        "text": [
+            "Another one of Nagata's life updates.",
+            "I've read a few of her works (not chronologically for some strange reason). She really is someone very interesting.",
+            "In this one she talks about love and relationships. I can relate to her struggle to not really get how it all works but kinda longing for companionship too...",
+            "In every of her autobiographical stories I can't help but really want to cheer her on and see her do well in life and be closer to happiness.",
+            "Her drawing style continues to be super original, charming and very expressive.",
+            "Even tough I enjoyed it plenty, it felt shorter than other of her works, which left me wanting more. I need to read more of her.",
+            "Very honest and heartfelt, as usual."
+        ]
+    },
+    {
         "type": "game",
         "title": "Katamari Damacy",
         "date": "2026-12-07",
